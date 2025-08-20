@@ -1,0 +1,122 @@
+/* Estilo general */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    color: #5a2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+.gif {
+   display: block;
+    margin: 0 auto 15px auto; 
+    max-width: 150px; 
+}
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #b30059;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
+}
+
+.buttons button {
+    background: #ff4d88;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.buttons button:hover {
+    background: #e60073;
+    transform: scale(1.05);
+}
+
+/* Animaciones de entrada y salida */
+.hidden {
+    opacity: 0;
+    transform: scale(0.95);
+    pointer-events: none;
+    max-height: 0;
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        max-height 0.4s ease;
+    overflow: hidden;
+}
+
+.visible {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+    max-height: 800px;
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        max-height 0.4s ease;
+    overflow: hidden;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+/* Carta y cupón con mismo centrado */
+.carta, .cupon {
+    max-width: 500px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+}
+
+/* Carta */
+.carta {
+    background: rgba(255, 255, 255, 0.85);
+    border: 2px solid #ff80b3;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(255, 105, 180, 0.4);
+    padding: 20px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* Cupón */
+.cupon-content {
+    background: #fff0f5;
+    border: 3px dashed #ff4d88;
+    border-radius: 20px;
+    padding: 20px 40px;
+    box-shadow: 0px 0px 15px rgba(255, 20, 147, 0.3);
+}
+
+.cupon-content h2 {
+    margin-top: 0;
+    color: #cc0066;
+}
+
+.cupon-content p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.valid-date {
+    display: block;
+    margin-top: 10px;
+    font-style: italic;
+    color: #a64d79;
+}
+
+
